@@ -1,4 +1,4 @@
-# AI Vendor Due Diligence and Contract Redline Playbook: Fireflies.ai
+# AI Vendor Due Diligence and Contract Negotiation Schedule: Fireflies.ai
 **Author:** Adaeze Udebuana, CIPP/E, AIGP | Common-Law Qualified Lawyer (BL & LLB)  
 **Frameworks Applied:** EU GDPR, EU AI Act (Art. 26 & 50), Schrems II / EU-US DPF, ISO/IEC 42001, EDPB WP 248
 
@@ -6,7 +6,7 @@
 
 **Status: Not Deployable Under Standard Terms (Conditional Go on Business/Enterprise Plans Only)**
 
-Fireflies.ai's standard Terms of Service grant the vendor a perpetual, irrevocable, sublicensable licence over all meeting content. This clause is fundamentally incompatible with GDPR controller obligations. Conditional deployment is viable strictly on Business or Enterprise plans, subject to executing the proposed DPA/ToS redlines, completing per-provider Transfer Impact Assessments (TIAs), and conducting a Data Protection Impact Assessment (DPIA) prior to production rollout. Free and Pro tiers carry unacceptable regulatory exposure for EU/EEA personal data.
+Fireflies.ai's standard Terms of Service grant the vendor a perpetual, irrevocable, sublicensable licence over all meeting content. This clause is fundamentally incompatible with GDPR controller obligations. Conditional deployment is viable strictly on Business or Enterprise plans, subject to executing the proposed DPA and ToS amendments, completing per-provider Transfer Impact Assessments (TIAs), and conducting a Data Protection Impact Assessment (DPIA) prior to production rollout. Free and Pro tiers carry unacceptable regulatory exposure for EU/EEA personal data.
 
 ---
 
@@ -38,7 +38,7 @@ This assessment evaluates **Fireflies.ai Corp.** (a US-based AI meeting assistan
 
 ## Repository Contents
 
-* [`Vendor-Due-Diligence-Report-Fireflies.ai.docx.pdf`](./Vendor-Due-Diligence-Report-Fireflies.ai.docx.pdf): Complete 9-page due diligence report containing vendor data flow mapping, clause-by-clause GDPR and EU AI Act gap analysis, prioritised ToS/DPA/Supplemental Terms redlines, and a three-phase implementation checklist (Pre-Contract, Pre-Deployment, and Ongoing DPO Monitoring).
+* [`Vendor-Due-Diligence-Report-Fireflies.ai.docx.pdf`](./Vendor-Due-Diligence-Report-Fireflies.ai.docx.pdf): Complete 9-page due diligence report containing vendor data flow mapping, clause-by-clause GDPR and EU AI Act gap analysis, prioritised amendments to the ToS, DPA and Supplemental Terms, and three-phase Implementation Requirements (Pre-Contract, Pre-Deployment, and Ongoing DPO Monitoring).
 
 ---
 
