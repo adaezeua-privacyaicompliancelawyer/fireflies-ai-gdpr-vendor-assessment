@@ -2,11 +2,13 @@
 **Author:** Adaeze Udebuana, CIPP/E, AIGP | Common-Law Qualified Lawyer (BL & LLB)  
 **Frameworks Applied:** EU GDPR, EU AI Act (Art. 26 & 50), Schrems II / EU-US DPF, ISO/IEC 42001, EDPB WP 248
 
+Happy to go through the report clause by clause with anyone weighing up an AI meeting assistant. [LinkedIn](https://www.linkedin.com/in/adaeze-udebuana-cipp-e-aigp-b4099316a)
+
 ## Executive Verdict
 
 **Status: Not Deployable Under Standard Terms (Conditional Go on Business/Enterprise Plans Only)**
 
-Fireflies.ai's standard Terms of Service grant the vendor a perpetual, irrevocable, sublicensable licence over all meeting content. This clause is fundamentally incompatible with GDPR controller obligations. Conditional deployment is viable strictly on Business or Enterprise plans, subject to executing the proposed DPA and ToS amendments, completing per-provider Transfer Impact Assessments (TIAs), and conducting a Data Protection Impact Assessment (DPIA) prior to production rollout. Free and Pro tiers carry unacceptable regulatory exposure for EU/EEA personal data.
+Fireflies.ai's standard Terms of Service grant the vendor a perpetual, irrevocable, sublicensable licence over all meeting content. A controller cannot accept that clause and still meet its GDPR obligations. Conditional deployment is viable strictly on Business or Enterprise plans, subject to executing the proposed DPA and ToS amendments, completing per-provider Transfer Impact Assessments (TIAs), and conducting a Data Protection Impact Assessment (DPIA) prior to production rollout. Free and Pro tiers carry unacceptable regulatory exposure for EU/EEA personal data.
 
 ---
 
@@ -42,6 +44,10 @@ This assessment evaluates **Fireflies.ai Corp.** (a US-based AI meeting assistan
 
 ---
 
-## Disclaimer
+## Note
 
-*This repository showcases an AI and Data Privacy vendor risk assessment framework for educational and portfolio purposes. It does not constitute formal legal advice.*
+This is a portfolio piece based on Fireflies.ai's published documents as at the dates above. It is not legal advice.
+
+## Contact
+
+If you have negotiated with an AI vendor on terms like these, I'd like to hear how it went. [LinkedIn](https://www.linkedin.com/in/adaeze-udebuana-cipp-e-aigp-b4099316a)
