@@ -1,6 +1,6 @@
 # AI Vendor Due Diligence and Contract Negotiation Schedule: Fireflies.ai
 **Author:** Adaeze Udebuana, CIPP/E, AIGP | Common-Law Qualified Lawyer (BL & LLB)  
-**Frameworks Applied:** EU GDPR, EU AI Act (Art. 26 & 50), Schrems II / EU-US DPF, ISO/IEC 42001, EDPB WP 248
+**Frameworks Applied:** EU GDPR, EU AI Act (Art. 4, 5 & 50), Schrems II / EU-US DPF, ISO/IEC 42001, EDPB WP 248
 
 Happy to go through the report clause by clause with anyone weighing up an AI meeting assistant. [LinkedIn](https://www.linkedin.com/in/adaeze-udebuana-cipp-e-aigp-b4099316a)
 
@@ -8,7 +8,7 @@ Happy to go through the report clause by clause with anyone weighing up an AI me
 
 **Status: Not Deployable Under Standard Terms (Conditional Go on Business/Enterprise Plans Only)**
 
-Fireflies.ai's standard Terms of Service grant the vendor a perpetual, irrevocable, sublicensable licence over all meeting content. A controller cannot accept that clause and still meet its GDPR obligations. Conditional deployment is viable strictly on Business or Enterprise plans, subject to executing the proposed DPA and ToS amendments, completing per-provider Transfer Impact Assessments (TIAs), and conducting a Data Protection Impact Assessment (DPIA) prior to production rollout. Free and Pro tiers carry unacceptable regulatory exposure for EU/EEA personal data.
+Fireflies.ai's standard Terms of Service grant the vendor a perpetual, irrevocable, sublicensable licence over all meeting content. A controller cannot accept that clause and still meet its GDPR obligations. Conditional deployment is viable strictly on Business or Enterprise plans, subject to executing the proposed DPA and ToS amendments, completing a Transfer Impact Assessment (TIA) for each sub-processor relying on SCCs, and conducting a Data Protection Impact Assessment (DPIA) prior to production rollout. Free and Pro tiers carry unacceptable regulatory exposure for EU/EEA personal data.
 
 ---
 
@@ -27,7 +27,7 @@ This assessment evaluates **Fireflies.ai Corp.** (a US-based AI meeting assistan
 | :--- | :--- | :--- | :--- |
 | **Broad Licence Grant** | ToS s.5(b) | **CRITICAL** | Perpetual, irrevocable, sublicensable licence and moral rights waiver surviving account deletion. **Fix:** Scope strictly to service delivery and remove the moral rights waiver. |
 | **Voice and Biometric Data** | GDPR Art. 9 / BIPA | **HIGH** | Sub-processor AssemblyAI extracts voice characteristics for speaker diarisation. **Fix:** Obtain written confirmation of ephemeral processing (no persistent voiceprints) or prohibit diarisation for EU data subjects. |
-| **US Sub-Processor Concentration** | Schrems II / GDPR Ch. V | **HIGH** | All 16 sub-processors are US-based (OpenAI, Anthropic, Groq, Baseten, Perplexity, ElevenLabs). **Fix:** Complete per-LLM TIAs (FISA 702 / EO 12333) and mandate EU hosting via Anthropic EU and Enterprise Private Storage. |
+| **US Sub-Processor Concentration** | Schrems II / GDPR Ch. V | **HIGH** | All 16 sub-processors are US-based (OpenAI, Anthropic, Groq, Baseten, Perplexity, ElevenLabs). **Fix:** Confirm DPF status, complete TIAs (FISA 702 / EO 12333) for those relying on SCCs and mandate EU hosting via Anthropic EU and Enterprise Private Storage. |
 | **Derived and De-Identified Data** | ToS s.5(c) / DPA s.2.6 | **HIGH** | Permits internal analytics and product improvement without meeting GDPR Recital 26 anonymisation thresholds. **Fix:** Carve out all meeting audio, transcripts, and summaries. |
 | **Open-Ended Service Data** | DPA s.2.7 | **HIGH** | Excludes operational and metadata from DPA safeguards under an open-ended definition. **Fix:** Enforce a closed-list definition classifying meeting titles, timestamps, and participant lists as Customer Personal Data. |
 | **Mandatory DPIA Triggers** | GDPR Art. 35 / WP 248 | **HIGH** | Triggers 4 of 9 EDPB criteria (systematic monitoring, large scale, LLM technology, potential biometrics). **Fix:** Complete DPIA prior to production deployment. |
